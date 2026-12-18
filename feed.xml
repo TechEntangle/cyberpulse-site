@@ -5,7 +5,7 @@
     <link>https://tusharvartak.com</link>
     <description>Executive cyber intelligence briefings on cyber risk, AI threats, infrastructure exposure, and board-level decision-making.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 14 Nov 2026 06:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:00:00 +0000</lastBuildDate>
     <atom:link href="https://tusharvartak.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://tusharvartak.com/assets/og/default.png</url>
@@ -13,13 +13,13 @@
       <link>https://tusharvartak.com</link>
     </image>
     <item>
-      <title>CyberPulse — Machine Pace, Human Stakes (2026-11-14)</title>
-      <link>https://tusharvartak.com/posts/cyberpulse-machine-pace-human-stakes.html</link>
-      <guid isPermaLink="true">https://tusharvartak.com/posts/cyberpulse-machine-pace-human-stakes.html</guid>
-      <pubDate>Sat, 14 Nov 2026 06:00:00 +0000</pubDate>
+      <title>CyberPulse — Ban the Payout, Audit the Gate (2026-12-11)</title>
+      <link>https://tusharvartak.com/posts/cyberpulse-ban-the-payout-audit-the-gate.html</link>
+      <guid isPermaLink="true">https://tusharvartak.com/posts/cyberpulse-ban-the-payout-audit-the-gate.html</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
       <dc:creator>Tushar Vartak</dc:creator>
-      <description>Executive cyber intelligence briefing for 2026-11-14.</description>
-      <enclosure url="https://tusharvartak.com/assets/covers/2026-11-14.png?v=20261114" type="image/png" length="0"/>
+      <description>Executive cyber intelligence briefing for 2026-12-11.</description>
+      <enclosure url="https://tusharvartak.com/assets/covers/2026-12-11.png?v=20261211" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>
